@@ -4,6 +4,31 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/gimkit-host/",
+      "destination": "/gimkit-host",
+      "permanent": true
+    },
+    {
+      "source": "/Gimkit-host",
+      "destination": "/gimkit-host",
+      "permanent": true
+    },
+    {
+      "source": "/Gimkit-host/",
+      "destination": "/gimkit-host",
+      "permanent": true
+    },
+    {
+      "source": "/Gimkit-Host",
+      "destination": "/gimkit-host",
+      "permanent": true
+    },
+    {
+      "source": "/Gimkit-Host/",
+      "destination": "/gimkit-host",
+      "permanent": true
+    },
+    {
       "source": "/siege-marketplace/",
       "destination": "/siege-marketplace",
       "permanent": true
