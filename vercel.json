@@ -4,6 +4,31 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/computer-associates-santa-clara/",
+      "destination": "/computer-associates-santa-clara",
+      "permanent": true
+    },
+    {
+      "source": "/Computer-associates-santa-clara",
+      "destination": "/computer-associates-santa-clara",
+      "permanent": true
+    },
+    {
+      "source": "/Computer-associates-santa-clara/",
+      "destination": "/computer-associates-santa-clara",
+      "permanent": true
+    },
+    {
+      "source": "/Computer-Associates-Santa-Clara",
+      "destination": "/computer-associates-santa-clara",
+      "permanent": true
+    },
+    {
+      "source": "/Computer-Associates-Santa-Clara/",
+      "destination": "/computer-associates-santa-clara",
+      "permanent": true
+    },
+    {
       "source": "/gimkit-host/",
       "destination": "/gimkit-host",
       "permanent": true
